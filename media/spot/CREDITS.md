@@ -1,0 +1,704 @@
+# 찾았냥! 사진 크레디트
+
+각 사진의 기준본과 게임용 변형본은 아래의 해당 라이선스에 따라 제공합니다. 원본 구도와 크기를 조정하고 AVIF로 변환했습니다. 비교용 사진은 사물의 색상과 모양, 위치, 개수 중 일부를 바꾸었습니다. 각 출처의 기존 변경 및 표시 사항은 원본 링크에서 확인할 수 있습니다.
+
+## 001 · 부라노섬 (이탈리아)
+
+kallerna · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Burano_Venice_14.jpg)
+
+Burano Venice 14.jpg  
+0-0.avif · 0-1.avif
+
+## 002 · 베르나차 (이탈리아)
+
+MedCruiseGuide.com · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Vernazza_and_the_sea%2C_Cinque_Terre%2C_Italy.jpg)
+
+Vernazza and the sea, Cinque Terre, Italy.jpg  
+1-0.avif · 1-1.avif
+
+## 003 · 블레드 호수 (슬로베니아)
+
+Luka Peternel · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Bled-Island-Castle-2021-Luka-Peternel.jpg)
+
+Bled-Island-Castle-2021-Luka-Peternel.jpg  
+2-0.avif · 2-1.avif
+
+## 004 · 카파도키아 (튀르키예)
+
+Arian Zwegers · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg)
+
+Cappadocia balloon trip, Ortahisar Castle (11893715185).jpg  
+3-0.avif · 3-1.avif
+
+## 005 · 주데카 운하 (이탈리아)
+
+Marco Ober · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Rio_Giudecca_in_Burano.jpg)
+
+Rio Giudecca in Burano.jpg  
+4-0.avif · 4-1.avif
+
+## 006 · 슈타우프바흐 폭포 (스위스)
+
+chensiyuan · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:1_lauterbrunnen_valley_2012b.jpg)
+
+1 lauterbrunnen valley 2012b.jpg  
+5-0.avif · 5-1.avif
+
+## 007 · 마을 광장 (이탈리아)
+
+Samoano · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Vernazza_15_bordercropped.jpg)
+
+Vernazza 15 bordercropped.jpg  
+6-0.avif · 6-1.avif
+
+## 008 · 라우터브루넨 계곡 (스위스)
+
+Jmblanco74 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Lauterbrunnen_valley.jpg)
+
+Lauterbrunnen valley.jpg  
+7-0.avif · 7-1.avif
+
+## 009 · 할슈타트 (오스트리아)
+
+chensiyuan · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:1_hallstatt_austria.jpg)
+
+1 hallstatt austria.jpg  
+8-0.avif · 8-1.avif
+
+## 010 · 포지타노의 노을 (이탈리아)
+
+JeCCo · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Positano_Sunset.JPG)
+
+Positano Sunset.JPG  
+9-0.avif · 9-1.avif
+
+## 011 · 부산 감천문화마을 (대한민국)
+
+Basile Morin · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Colorful_houses_in_Gamcheon_Culture_Village_at_sunset_in_Busan_South_Korea.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/south-korea/busan--attraction-1.webp)
+
+Colorful houses in Gamcheon Culture Village at sunset in Busan South Korea.jpg  
+10-0.avif · 10-1.avif
+
+## 012 · 서울 북촌한옥마을 (대한민국)
+
+Basile Morin · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/south-korea/seoul--attraction-2.webp)
+
+Bukchon-ro 11-gil street with hanok houses at blue hour in Bukchon Hanok Village Seoul.jpg  
+11-0.avif · 11-1.avif
+
+## 013 · 서울 경복궁 경회루 (대한민국)
+
+Frank Schulenburg · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Gyeonghoeru_%28Royal_Banquet_Hall%29_at_Gyeongbokgung_Palace%2C_Seoul.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/south-korea/seoul--attraction-1.webp)
+
+Gyeonghoeru (Royal Banquet Hall) at Gyeongbokgung Palace, Seoul.jpg  
+12-0.avif · 12-1.avif
+
+## 014 · 경주 동궁과 월지 (대한민국)
+
+Basile Morin · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Water_reflection_of_Donggung_Palace_in_Wolji_Pond_at_blue_hour_in_Gyeongju_South_Korea.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/south-korea/gyeongju--attraction-5.webp)
+
+Water reflection of Donggung Palace in Wolji Pond at blue hour in Gyeongju South Korea.jpg  
+13-0.avif · 13-1.avif
+
+## 015 · 부산 해동용궁사 (대한민국)
+
+Christian Bolz · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Haedong_Yonggungsa_Temple_near_Busan.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/south-korea/busan--attraction-3.webp)
+
+Haedong Yonggungsa Temple near Busan.jpg  
+14-0.avif · 14-1.avif
+
+## 016 · 전주 한옥마을 (대한민국)
+
+Mobius6 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Village_20230408_014.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/south-korea/jeonju.webp)
+
+Jeonju Hanok Village 20230408 014.jpg  
+15-0.avif · 15-1.avif
+
+## 017 · 부산 해운대해수욕장 (대한민국)
+
+StephNurnberg · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Haeundae_Beach_in_Busan.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/south-korea/busan--attraction-2.webp)
+
+Haeundae Beach in Busan.jpg  
+16-0.avif · 16-1.avif
+
+## 018 · 미야지마 이쓰쿠시마 신사 (일본)
+
+JohnnyOneSpeed · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_at_high_tide.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/japan/hiroshima-miyajima.webp)
+
+Itsukushima Shrine at high tide.jpg  
+17-0.avif · 17-1.avif
+
+## 019 · 도쿄 시부야 (일본)
+
+Maarten Heerlien from The Hague, The Netherlands · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Neon_in_the_streets_of_Shibuya_%289412153000%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/japan/tokyo.webp)
+
+Neon in the streets of Shibuya (9412153000).jpg  
+18-0.avif · 18-1.avif
+
+## 020 · 닛코 도쇼구 요메이몬 (일본)
+
+Nerotaso · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Toshogu_shrine_yomeimon_gate.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/japan/nikko.webp)
+
+Toshogu shrine yomeimon gate.jpg  
+19-0.avif · 19-1.avif
+
+## 021 · 가나자와 겐로쿠엔 (일본)
+
+KimonBerlin · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Kotojitoro_%28lantern%29_in_Kenrokuen_garden%2C_Kanazawa%2C_Japan_%282621644979%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/japan/kanazawa.webp)
+
+Kotojitoro (lantern) in Kenrokuen garden, Kanazawa, Japan (2621644979).jpg  
+20-0.avif · 20-1.avif
+
+## 022 · 베이징 자금성 (중국)
+
+Güldem Üstün from Istanbul, TURKEY · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:China_%28Beijing%29_Aerial_view_of_Forbidden_City_%2838884882275%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/china/beijing.webp)
+
+China (Beijing) Aerial view of Forbidden City (38884882275).jpg  
+21-0.avif · 21-1.avif
+
+## 023 · 리장 고성 (중국)
+
+CEphoto, Uwe Aranas · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_Old-town-01.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/china/lijiang-yunnan.webp)
+
+Lijiang Yunnan Old-town-01.jpg  
+22-0.avif · 22-1.avif
+
+## 024 · 상하이 푸둥 (중국)
+
+King of Hearts · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/china/shanghai.webp)
+
+Pudong Shanghai November 2017.jpg  
+23-0.avif · 23-1.avif
+
+## 025 · 쑤저우 졸정원 (중국)
+
+King of Hearts · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Humble_Administrator's_Garden_Suzhou_November_2017_004.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/china/suzhou-hangzhou.webp)
+
+Humble Administrator's Garden Suzhou November 2017 004.jpg  
+24-0.avif · 24-1.avif
+
+## 026 · 시안 병마용갱 (중국)
+
+Jmhullot · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Terracotta_Army%2C_View_of_Pit_1.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/china/xi-an.webp)
+
+Terracotta Army, View of Pit 1.jpg  
+25-0.avif · 25-1.avif
+
+## 027 · 프놈펜 왕궁 (캄보디아)
+
+Hanay · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Royal_Palace%2C_Phnom_Penh_Cambodia_1.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/cambodia/phnom-penh.webp)
+
+Royal Palace, Phnom Penh Cambodia 1.jpg  
+26-0.avif · 26-1.avif
+
+## 028 · 쿠알라룸푸르 (말레이시아)
+
+CEphoto, Uwe Aranas · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Skyline-01.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/malaysia/kuala-lumpur.webp)
+
+Kuala Lumpur Malaysia Skyline-01.jpg  
+27-0.avif · 27-1.avif
+
+## 029 · 호이안 구시가지 (베트남)
+
+Steffen Schmitz (more photos) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An%2C_Ancient_Town%2C_2020-01_CN-10.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/vietnam/hoi-an.webp)
+
+Hội An, Ancient Town, 2020-01 CN-10.jpg  
+28-0.avif · 28-1.avif
+
+## 030 · 후에 황성 오문 (베트남)
+
+Supanut Arunoprayote · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Meridian_Gate%2C_Hue_%28I%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/vietnam/hue.webp)
+
+Meridian Gate, Hue (I).jpg  
+29-0.avif · 29-1.avif
+
+## 031 · 암리차르 황금사원 (인도)
+
+Oleg Yunakov · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Hamandir_Sahib_%28Golden_Temple%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/india/amritsar.webp)
+
+Hamandir Sahib (Golden Temple).jpg  
+30-0.avif · 30-1.avif
+
+## 032 · 아그라 타지마할 (인도)
+
+Yann; edited by King of Hearts · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Taj_Mahal%2C_Agra%2C_India_edit2.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/india/agra.webp)
+
+Taj Mahal, Agra, India edit2.jpg  
+31-0.avif · 31-1.avif
+
+## 033 · 자이푸르 바람의 궁전 (인도)
+
+Chainwit. · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/india/jaipur.webp)
+
+East facade Hawa Mahal Jaipur from ground level (July 2022) - img 01.jpg  
+32-0.avif · 32-1.avif
+
+## 034 · 우다이푸르 피촐라 호수 (인도)
+
+Jakub Hałun · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:20191207_Lake_Pichola%2C_City_Palace%2C_Udaipur%2C_1516_7254.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/india/udaipur.webp)
+
+20191207 Lake Pichola, City Palace, Udaipur, 1516 7254.jpg  
+33-0.avif · 33-1.avif
+
+## 035 · 보로부두르의 일출 (인도네시아)
+
+Christopher Michel · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Borobudur_Sunrise_and_Volcano_View.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/indonesia/yogyakarta-borobudur.webp)
+
+Borobudur Sunrise and Volcano View.jpg  
+34-0.avif · 34-1.avif
+
+## 036 · 비간 크리솔로고 거리 (필리핀)
+
+Simon Burchell · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Vigan_Calle_Crisologo_1.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/philippines/vigan.webp)
+
+Vigan Calle Crisologo 1.jpg  
+35-0.avif · 35-1.avif
+
+## 037 · 시드니 오페라 하우스 (호주)
+
+Benh LIEU SONG (Flickr) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/australia/sydney.webp)
+
+Sydney Opera House and Harbour Bridge Dusk (2) 2019-06-21.jpg  
+36-0.avif · 36-1.avif
+
+## 038 · 멜버른 플린더스 스트리트역 (호주)
+
+Dietmar Rabich · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Melbourne_%28AU%29%2C_Flinders_Street_Railway_Station_--_2019_--_1583.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/australia/melbourne.webp)
+
+Melbourne (AU), Flinders Street Railway Station -- 2019 -- 1583.jpg  
+37-0.avif · 37-1.avif
+
+## 039 · 휘슬러 빌리지 (캐나다)
+
+Richie Diesterheft from Santa Barbara, CA, USA · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Whistler%2C_British_Columbia%2C_Canada_%2820823228892%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/canada/whistler.webp)
+
+Whistler, British Columbia, Canada (20823228892).jpg  
+38-0.avif · 38-1.avif
+
+## 040 · 프라하 성과 비투스 대성당 (체코)
+
+Dennis G. Jarvis · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Czech-03993_-_Boat_Station_%26_St._Vitus_Cathedral_%2832980108646%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/czech-republic/prague.webp)
+
+Czech-03993 - Boat Station & St. Vitus Cathedral (32980108646).jpg  
+39-0.avif · 39-1.avif
+
+## 041 · 흐바르 구시가지 (크로아티아)
+
+Falk2 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:J32_727_Hvar-Stadt%2C_Sv._Stjepan.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/croatia/hvar.webp)
+
+J32 727 Hvar-Stadt, Sv. Stjepan.jpg  
+40-0.avif · 40-1.avif
+
+## 042 · 몽생미셸 (프랑스)
+
+Lynx1211 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Mont_St_Michel_at_sunrise.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/france/mont-saint-michel.webp)
+
+Mont St Michel at sunrise.jpg  
+41-0.avif · 41-1.avif
+
+## 043 · 니스 해변 산책로 (프랑스)
+
+Uhooep · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_%28Nice%29%2C_France.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/france/nice-french-riviera.webp)
+
+Promenade des Anglais (Nice), France.jpg  
+42-0.avif · 42-1.avif
+
+## 044 · 고르드 언덕 마을 (프랑스)
+
+Einaz80 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Village_of_Gordes.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/france/provence-luberon.webp)
+
+Village of Gordes.jpg  
+43-0.avif · 43-1.avif
+
+## 045 · 잘츠부르크 구시가지 (오스트리아)
+
+Uoaei1 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Salzburg_Altstadt_Panorama_20170409_01.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/austria/salzburg.webp)
+
+Salzburg Altstadt Panorama 20170409 01.jpg  
+44-0.avif · 44-1.avif
+
+## 046 · 인스브루크 노르트케테 (오스트리아)
+
+böhringer friedrich · [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Innsbruck_Panorama_Nordkette_3.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/austria/innsbruck.webp)
+
+Innsbruck Panorama Nordkette 3.jpg  
+45-0.avif · 45-1.avif
+
+## 047 · 그라츠 시계탑 (오스트리아)
+
+C.Stadler/Bwag · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Graz_-_Schlo%C3%9Fberg_%28b%29.JPG) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/austria/graz.webp)
+
+Graz - Schloßberg (b).JPG  
+46-0.avif · 46-1.avif
+
+## 048 · 드레스덴 엘베강 (독일)
+
+Ad Meskens · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Dresden_Skyline_05.JPG) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/germany/dresden.webp)
+
+Dresden Skyline 05.JPG  
+47-0.avif · 47-1.avif
+
+## 049 · 함부르크 엘프필하모니 (독일)
+
+Niels Johannes · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Elbphilharmonie_Hamburg_August_2023.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/germany/hamburg.webp)
+
+Elbphilharmonie Hamburg August 2023.jpg  
+48-0.avif · 48-1.avif
+
+## 050 · 하이델베르크 성 (독일)
+
+Eugene Alvin Villar (seav) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:View_of_Heidelberg_Castle_and_eastern_Altstadt_from_Alte_Br%C3%BCcke.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/germany/heidelberg-neckar-valley.webp)
+
+View of Heidelberg Castle and eastern Altstadt from Alte Brücke.jpg  
+49-0.avif · 49-1.avif
+
+## 051 · 뮌헨 신시청사 (독일)
+
+Diliff · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Rathaus_and_Marienplatz_from_Peterskirche_-_August_2006.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/germany/munich.webp)
+
+Rathaus and Marienplatz from Peterskirche - August 2006.jpg  
+50-0.avif · 50-1.avif
+
+## 052 · 뉘른베르크 구시가지 (독일)
+
+Ввласенко · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:View_of_Nuremberg_from_the_Nuremberg_Castle._Germany.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/germany/nuremberg.webp)
+
+View of Nuremberg from the Nuremberg Castle. Germany.jpg  
+51-0.avif · 51-1.avif
+
+## 053 · 메테오라 대수도원 (그리스)
+
+Janmad · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Megalo_Meteoro_panorama.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/greece/meteora.webp)
+
+Megalo Meteoro panorama.jpg  
+52-0.avif · 52-1.avif
+
+## 054 · 산토리니 이아 마을 (그리스)
+
+Giles Laurent · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/greece/santorini.webp)
+
+1000 Three domes of Oia in Santorini Photo by Giles Laurent.jpg  
+53-0.avif · 53-1.avif
+
+## 055 · 코르푸 구시가지 (그리스)
+
+Anton Zelenov · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Old_Corfu_town_aerial_01.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/greece/corfu.webp)
+
+Old Corfu town aerial 01.jpg  
+54-0.avif · 54-1.avif
+
+## 056 · 에게르 성 (헝가리)
+
+Antissimo · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Castle_of_Eger_promenade.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/hungary/eger.webp)
+
+Castle of Eger promenade.jpg  
+55-0.avif · 55-1.avif
+
+## 057 · 쇼프론 화재 감시탑 (헝가리)
+
+HV~huwiki at Hungarian Wikipedia · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Fire_Tower_%28Sopron%2C_Hungary%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/hungary/sopron.webp)
+
+Fire Tower (Sopron, Hungary).jpg  
+56-0.avif · 56-1.avif
+
+## 058 · 코크 세인트 핀 바 대성당 (아일랜드)
+
+David P Howard · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:St_Fin_Barre's_Cathedral%2C_Cork_-_geograph.org.uk_-_5164946.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/ireland/cork-cobh.webp)
+
+St Fin Barre's Cathedral, Cork - geograph.org.uk - 5164946.jpg  
+57-0.avif · 57-1.avif
+
+## 059 · 더블린 리피강 (아일랜드)
+
+P. Hughes · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Dubln_-_River_Liffey_with_Ha'Penny_Bridge_in_distance.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/ireland/dublin.webp)
+
+Dubln - River Liffey with Ha'Penny Bridge in distance.jpg  
+58-0.avif · 58-1.avif
+
+## 060 · 두오모에서 본 피렌체 (이탈리아)
+
+Rhododendrites · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Florence_from_the_Duomo_terrace_%2861408p%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/italy/florence-tuscany.webp)
+
+Florence from the Duomo terrace (61408p).jpg  
+59-0.avif · 59-1.avif
+
+## 061 · 암스테르담 운하 (네덜란드)
+
+Ank Kumar · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Amsterdam_Canals_%28Ank_Kumar%29_03.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/netherlands/amsterdam.webp)
+
+Amsterdam Canals (Ank Kumar) 03.jpg  
+60-0.avif · 60-1.avif
+
+## 062 · 로테르담 에라스뮈스교 (네덜란드)
+
+Martin Falbisoner · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Erasmusbrug%2C_September_2019.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/netherlands/rotterdam.webp)
+
+Erasmusbrug, September 2019.jpg  
+61-0.avif · 61-1.avif
+
+## 063 · 올레순 (노르웨이)
+
+Diego Delso · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Vista_de_%C3%85lesund_desde_Aksla%2C_Noruega%2C_2019-09-01%2C_DD_16.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/norway/alesund-atlantic-road.webp)
+
+Vista de Ålesund desde Aksla, Noruega, 2019-09-01, DD 16.jpg  
+62-0.avif · 62-1.avif
+
+## 064 · 베르겐 브뤼겐 (노르웨이)
+
+Diego Delso · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Bryggen%2C_Bergen%2C_Noruega%2C_2019-09-08%2C_DD_115-117_PAN.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/norway/bergen.webp)
+
+Bryggen, Bergen, Noruega, 2019-09-08, DD 115-117 PAN.jpg  
+63-0.avif · 63-1.avif
+
+## 065 · 크라쿠프 직물회관 (폴란드)
+
+Igor123121 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Cloth_Hall%2C_3_Main_Market_Square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/poland/krakow.webp)
+
+Kraków Cloth Hall, 3 Main Market Square, Old Town, Kraków, Poland.jpg  
+64-0.avif · 64-1.avif
+
+## 066 · 포즈난 구시장 광장 (폴란드)
+
+A.Savin · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Poznan_10-2013_img15_Old_Market.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/poland/poznan.webp)
+
+Poznan 10-2013 img15 Old Market.jpg  
+65-0.avif · 65-1.avif
+
+## 067 · 부에노스아이레스 오벨리스크 (아르헨티나)
+
+Dpalma01 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Obelisco_de_Buenos_Aires_at_sunset.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/argentina/buenos-aires.webp)
+
+Obelisco de Buenos Aires at sunset.jpg  
+66-0.avif · 66-1.avif
+
+## 068 · 오루프레투 (브라질)
+
+Alvesgaspar · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Ouro_Preto_November_2009-13.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/brazil/ouro-preto.webp)
+
+Ouro Preto November 2009-13.jpg  
+67-0.avif · 67-1.avif
+
+## 069 · 파라치 구시가지 (브라질)
+
+Alfredo J G A Borba · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Historic_Centre_of_Paraty.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/brazil/paraty-ilha-grande.webp)
+
+Historic Centre of Paraty.jpg  
+68-0.avif · 68-1.avif
+
+## 070 · 사우바도르 펠로우리뉴 (브라질)
+
+Paul R. Burley · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Largo_do_Pelourinho_Salvador_2019-9754_%28cropped%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/brazil/salvador.webp)
+
+Largo do Pelourinho Salvador 2019-9754 (cropped).jpg  
+69-0.avif · 69-1.avif
+
+## 071 · 칠로에섬 카스트로 (칠레)
+
+Christian Córdova · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Palafitos_de_Castro.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/chile/chiloe.webp)
+
+Palafitos de Castro.jpg  
+70-0.avif · 70-1.avif
+
+## 072 · 발파라이소 (칠레)
+
+Winniepix · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Colourful_houses_in_Valparaiso%2C_Chile_%2839238188191%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/chile/valparaiso.webp)
+
+Colourful houses in Valparaiso, Chile (39238188191).jpg  
+71-0.avif · 71-1.avif
+
+## 073 · 산티아고 대성당 (칠레)
+
+Rjcastillo · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_Santiago_I.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/chile/santiago.webp)
+
+Catedral Metropolitana de Santiago I.jpg  
+72-0.avif · 72-1.avif
+
+## 074 · 카르타헤나 산토도밍고 광장 (콜롬비아)
+
+© Dr. Thomas Liptak · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Colombia%2C_Cartagena%2C_Sector_Antiguo%2C_Plaza_de_Santo_Domingo.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/colombia/cartagena.webp)
+
+Colombia, Cartagena, Sector Antiguo, Plaza de Santo Domingo.jpg  
+73-0.avif · 73-1.avif
+
+## 075 · 과타페 바위 (콜롬비아)
+
+Elena.laps · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:El_Pe%C3%B1%C3%B3n_de_Guatap%C3%A9_from_a_highway_bridge.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/colombia/guatape.webp)
+
+El Peñón de Guatapé from a highway bridge.jpg  
+74-0.avif · 74-1.avif
+
+## 076 · 코코라 계곡 (콜롬비아)
+
+Bernard Gagnon · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Valle_de_Cocora%2C_Colombia_02.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/colombia/salento-cocora.webp)
+
+Valle de Cocora, Colombia 02.jpg  
+75-0.avif · 75-1.avif
+
+## 077 · 비야데레이바 마요르 광장 (콜롬비아)
+
+Bernard Gagnon · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Villa_de_Leyva_02.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/colombia/villa-de-leyva.webp)
+
+Plaza Mayor, Villa de Leyva 02.jpg  
+76-0.avif · 76-1.avif
+
+## 078 · 셰프샤우엔 (모로코)
+
+Badr Rachadi · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Chefchaouen-the-blue-city-of-morocco-with-the-mountain-view-in-the-backrgound.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/morocco/chefchaouen.webp)
+
+Chefchaouen-the-blue-city-of-morocco-with-the-mountain-view-in-the-backrgound.jpg  
+77-0.avif · 77-1.avif
+
+## 079 · 에사우이라 항구 (모로코)
+
+Adam Harangozó · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Port_of_Essaouira_01.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/morocco/essaouira.webp)
+
+Port of Essaouira 01.jpg  
+78-0.avif · 78-1.avif
+
+## 080 · 마라케시 제마엘프나 광장 (모로코)
+
+Herokk · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_Marrakech_at_sunset.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/morocco/marrakech.webp)
+
+Jemaa el-Fnaa Marrakech at sunset.jpg  
+79-0.avif · 79-1.avif
+
+## 081 · 스톤타운 옛 요새 (탄자니아)
+
+Diego Delso · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Fuerte_Viejo%2C_Stone_Town%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-05-31%2C_DD_32.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/tanzania/stone-town.webp)
+
+Fuerte Viejo, Stone Town, Zanzíbar, Tanzania, 2024-05-31, DD 32.jpg  
+80-0.avif · 80-1.avif
+
+## 082 · 이스탄불의 모스크 (튀르키예)
+
+Alvesgaspar · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Istanbul_July_2022-2.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/turkey/istanbul.webp)
+
+Hagia Sophia Istanbul July 2022-2.jpg  
+81-0.avif · 81-1.avif
+
+## 083 · 안탈리아 옛 항구 (튀르키예)
+
+REHBER0770 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Antalya_kalei%C3%A7i_2.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/turkey/antalya-turquoise-coast.webp)
+
+Antalya kaleiçi 2.jpg  
+82-0.avif · 82-1.avif
+
+## 084 · 에페소스 셀수스 도서관 (튀르키예)
+
+Benh LIEU SONG · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/turkey/ephesus.webp)
+
+Ephesus Celsus Library Façade.jpg  
+83-0.avif · 83-1.avif
+
+## 085 · 아코 구시가 (이스라엘)
+
+Adam Jones from Kelowna, BC, Canada · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:View_over_Akko_%28Acre%29_from_Old_City_Walls_-_Akko_-_Israel_%285693252457%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/israel/acre-old-city.webp)
+
+View over Akko (Acre) from Old City Walls - Akko - Israel (5693252457).jpg  
+84-0.avif · 84-1.avif
+
+## 086 · 하이파 바하이 정원 (이스라엘)
+
+Dani Lavi 0007 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Bahai_Garden_in_Haifa_Israel.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/israel/haifa-bahai-gardens.webp)
+
+Bahai Garden in Haifa Israel.jpg  
+85-0.avif · 85-1.avif
+
+## 087 · 비블로스 성 (레바논)
+
+Choinowski · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Byblos_Castle_in_2018.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/lebanon/byblos.webp)
+
+Byblos Castle in 2018.jpg  
+86-0.avif · 86-1.avif
+
+## 088 · 아이트 벤 하두 (모로코)
+
+C messier · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/morocco/ait-benhaddou-ouarzazate.webp)
+
+Ait Zineb - Ksar of Aït Benhaddou - 20190716174408.jpg  
+87-0.avif · 87-1.avif
+
+## 089 · 칼마르성 (스웨덴)
+
+Pudelek · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Kalmar_castle_%28by_Pudelek%29.JPG) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/sweden/kalmar-oland.webp)
+
+Kalmar castle (by Pudelek).JPG  
+88-0.avif · 88-1.avif
+
+## 090 · 스톡홀름 구시가 (스웨덴)
+
+Julian Herzog (Website) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Storkyrkan_and_Kungliga_slottet_Stockholm_2016_01.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/sweden/stockholm.webp)
+
+Storkyrkan and Kungliga slottet Stockholm 2016 01.jpg  
+89-0.avif · 89-1.avif
+
+## 091 · 베른 구시가 (스위스)
+
+Daniel Kraft · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Bern_Altstadt_von_Rosengarten_20211007.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/switzerland/bern.webp)
+
+Bern Altstadt von Rosengarten 20211007.jpg  
+90-0.avif · 90-1.avif
+
+## 092 · 산세바스티안 라콘차 해변 (스페인)
+
+Ermell · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:San_Sebastian_La_Concha-20120902-RM-125922.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/spain/san-sebastian-basque.webp)
+
+San Sebastian La Concha-20120902-RM-125922.jpg  
+91-0.avif · 91-1.avif
+
+## 093 · 세비야 스페인 광장 (스페인)
+
+Carlos Delgado · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/spain/seville.webp)
+
+Plaza de España (Sevilla) - 01.jpg  
+92-0.avif · 92-1.avif
+
+## 094 · 세인트아이브스 항구 (영국)
+
+ArildV · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:St_Ives_Habour_July_2026_01.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/united-kingdom/cornwall.webp)
+
+St Ives Habour July 2026 01.jpg  
+93-0.avif · 93-1.avif
+
+## 095 · 에든버러성 (영국)
+
+Peulle · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_dec.23_%282%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/united-kingdom/edinburgh.webp)
+
+Edinburgh Castle dec.23 (2).jpg  
+94-0.avif · 94-1.avif
+
+## 096 · 런던 웨스트민스터 (영국)
+
+Mikey from Wythenshawe, Manchester, UK · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Houses_of_Parliament%2C_Big_Ben_Clock_Tower%2C_River_Thames_%26_Westminster_Bridge_%288649140544%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/united-kingdom/london.webp)
+
+Houses of Parliament, Big Ben Clock Tower, River Thames & Westminster Bridge (8649140544).jpg  
+95-0.avif · 95-1.avif
+
+## 097 · 케임브리지 캠강 (영국)
+
+Peter Trimming · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Punting_on_the_River_Cam%2C_Cambridge_-_geograph.org.uk_-_1959053.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/united-kingdom/oxford-cambridge.webp)
+
+Punting on the River Cam, Cambridge - geograph.org.uk - 1959053.jpg  
+96-0.avif · 96-1.avif
+
+## 098 · 요크 민스터 (영국)
+
+Oscar Taylor · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:York_Minster_from_the_city_walls_-_geograph.org.uk_-_7551008.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/united-kingdom/york.webp)
+
+York Minster from the city walls - geograph.org.uk - 7551008.jpg  
+97-0.avif · 97-1.avif
+
+## 099 · 시카고강 (미국)
+
+Roy Luck · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Wendella_architecture_tour_on_Chicago_River_%289433676806%29.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/united-states/chicago.webp)
+
+Wendella architecture tour on Chicago River (9433676806).jpg  
+98-0.avif · 98-1.avif
+
+## 100 · 뉴올리언스 프렌치 쿼터 (미국)
+
+rboed* · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:New_Orleans%2C_Louisiana_April_2024_-_French_Quarter_balconies_and_crowds.jpg) · [사진 제공 경로](https://github.com/jamesdillon9051-sketch/Top-travel-destinations/blob/main/content/images/united-states/new-orleans.webp)
+
+New Orleans, Louisiana April 2024 - French Quarter balconies and crowds.jpg  
+99-0.avif · 99-1.avif
+
