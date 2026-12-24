@@ -3152,3 +3152,353 @@ Benh LIEU SONG · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/
 Moulin Saulnier moteur hydraulique.jpg  
 449-0.avif · 449-1.avif · 449-2.avif
 
+## 451 · 뒬멘의 눈 덮인 주차장 (독일)
+
+Dietmar Rabich / Wikimedia Commons / “Dülmen, Sportzentrum Süd, Parkplatz -- 2026 -- 0223” / CC BY-SA 4.0 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:D%C3%BClmen%2C_Sportzentrum_S%C3%BCd%2C_Parkplatz_--_2026_--_0223.jpg)
+
+Dülmen, Sportzentrum Süd, Parkplatz -- 2026 -- 0223.jpg  
+450-0.avif · 450-1.avif · 450-2.avif
+
+## 452 · 숲속의 그네와 시소 (우크라이나)
+
+Rbrechko · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Children's_playground_in_the_sanatorium_park_in_Shklo.jpg)
+
+Children's playground in the sanatorium park in Shklo.jpg  
+451-0.avif · 451-1.avif · 451-2.avif
+
+## 453 · 린도스의 옛 풍차 (그리스)
+
+Saffron Blaze · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Lindos_Windmill.jpg)
+
+Lindos Windmill.jpg  
+452-0.avif · 452-1.avif · 452-2.avif
+
+## 454 · 교토 히가시야마의 종이우산 거리 (일본)
+
+Basile Morin · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Pedestrian_road_with_pavements_and_paper_umbrellas%2C_Higashiyama-ku%2C_Kyoto%2C_Japan%2C_early_morning.jpg)
+
+Pedestrian road with pavements and paper umbrellas, Higashiyama-ku, Kyoto, Japan, early morning.jpg  
+453-0.avif · 453-1.avif · 453-2.avif
+
+## 455 · 코펜하겐의 카리타스 분수 (덴마크)
+
+Moahim · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:2019_-_Caritasbr%C3%B8nden_om_aftenen.jpg)
+
+2019 - Caritasbrønden om aftenen.jpg  
+454-0.avif · 454-1.avif · 454-2.avif
+
+## 456 · 눈 내린 슈베비슈할의 광장 (독일)
+
+Petar Milošević · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Schw%C3%A4bisch_Hall_in_winter.jpg)
+
+Schwäbisch Hall in winter.jpg  
+455-0.avif · 455-1.avif · 455-2.avif
+
+## 457 · 베네치아 리알토 다리의 곤돌라 (이탈리아)
+
+Saffron Blaze · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Rialto_Gondoliers.jpg)
+
+Rialto Gondoliers.jpg  
+456-0.avif · 456-1.avif · 456-2.avif
+
+## 458 · 스톡홀름 쿵스가탄의 겨울밤 (스웨덴)
+
+Arild Vågen · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Kungsgatan_January_2014_02.jpg)
+
+Kungsgatan January 2014 02.jpg  
+457-0.avif · 457-1.avif · 457-2.avif
+
+## 459 · 눈 내린 예세니크역 (체코)
+
+Pudelek · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Jesen%C3%ADk_train_station_2025.01.jpg)
+
+Jeseník train station 2025.01.jpg  
+458-0.avif · 458-1.avif · 458-2.avif
+
+## 460 · 샌프란시스코 페리 빌딩 (미국)
+
+JaGa · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:San_Francisco_Ferry_Building_%28cropped%29.jpg)
+
+San Francisco Ferry Building (cropped).jpg  
+459-0.avif · 459-1.avif · 459-2.avif
+
+## 461 · 트리잔나 다리와 산성 (오스트리아)
+
+Kabelleger · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:%C3%96BB_1116_with_EC_163_on_Trisanna_Bridge.jpg)
+
+ÖBB 1116 with EC 163 on Trisanna Bridge.jpg  
+460-0.avif · 460-1.avif · 460-2.avif
+
+## 462 · 리즈바르크바르민스키의 성 (폴란드)
+
+© Scotch Mist / Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Lidzbark_Warmi%C5%84ski_2023_16_Grabowski_Palace_Castle.jpg)
+
+Lidzbark Warmiński 2023 16 Grabowski Palace Castle.jpg  
+461-0.avif · 461-1.avif · 461-2.avif
+
+## 463 · 스트랫퍼드의 퍼스 카운티 법원 (캐나다)
+
+Chris Woodrich · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Perth_County_Courthouse%2C_Stratford%2C_Ontario%2C_2025-08-04_01.jpg)
+
+Perth County Courthouse, Stratford, Ontario, 2025-08-04 01.jpg  
+462-0.avif · 462-1.avif · 462-2.avif
+
+## 464 · 미요의 옛 다리와 물레방앗간 (프랑스)
+
+Krzysztof Golik · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Mill_on_the_old_bridge_in_Millau_13.jpg)
+
+Mill on the old bridge in Millau 13.jpg  
+463-0.avif · 463-1.avif · 463-2.avif
+
+## 465 · 산타나의 전통 초가집 (포르투갈)
+
+H. Zell · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Traditional_farmhouse_-_Santana_06.jpg)
+
+Traditional farmhouse - Santana 06.jpg  
+464-0.avif · 464-1.avif · 464-2.avif
+
+## 466 · 플라야 산티아고의 기와집 (스페인)
+
+Llez · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:House_-_Playa_Santiago_01.jpg)
+
+House - Playa Santiago 01.jpg  
+465-0.avif · 465-1.avif · 465-2.avif
+
+## 467 · 켄트주 클리프의 석조 납골당 (영국)
+
+Slaunger · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Charnel_House_at_St_Helens_Church%2C_Cliffe%2C_Kent%2C_England%2C_2015-05-06-5136.jpg)
+
+Charnel House at St Helens Church, Cliffe, Kent, England, 2015-05-06-5136.jpg  
+466-0.avif · 466-1.avif · 466-2.avif
+
+## 468 · 메릴랜드의 베스트 농장 (미국)
+
+Acroterion · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Best_Farm_MNB_MD3.jpg)
+
+Best Farm MNB MD3.jpg  
+467-0.avif · 467-1.avif · 467-2.avif
+
+## 469 · 레드블러프의 오드펠로스 회관 (미국)
+
+© Frank Schulenburg · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Odd_Fellows_Building_in_Red_Bluff.jpg)
+
+Odd Fellows Building in Red Bluff.jpg  
+468-0.avif · 468-1.avif · 468-2.avif
+
+## 470 · 세게드 국립극장 (헝가리)
+
+Plamen Agov (user:MrPanyGoff) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:National_Theatre_of_Szeged.jpg)
+
+National Theatre of Szeged.jpg  
+469-0.avif · 469-1.avif · 469-2.avif
+
+## 471 · 투부르보 마주스의 포룸 (튀니지)
+
+Skander zarrad · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Forum_et_ses_annexes_Thuburbo_Majus_vue1.jpg)
+
+Forum et ses annexes Thuburbo Majus vue1.jpg  
+470-0.avif · 470-1.avif · 470-2.avif
+
+## 472 · 오르후스의 학교 중앙홀 (덴마크)
+
+© [Villy Fink Isaksen](https://commons.wikimedia.org/wiki/User:Villy_Fink_Isaksen), [Wikimedia Commons](https://commons.wikimedia.org/), License [cc-by-sa-3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:L%C3%A6ss%C3%B8esgades_Skole_et_kig_ned_i_hallen.jpg)
+
+Læssøesgades Skole et kig ned i hallen.jpg  
+471-0.avif · 471-1.avif · 471-2.avif
+
+## 473 · 루앙프라방의 호텔 식당 (라오스)
+
+Basile Morin · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Restaurant_room_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg)
+
+Restaurant room of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg  
+472-0.avif · 472-1.avif · 472-2.avif
+
+## 474 · 내셔널 갤러리의 실내 (싱가포르)
+
+Basile Morin · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Gallery_Singapore.jpg)
+
+Interior of the National Gallery Singapore.jpg  
+473-0.avif · 473-1.avif · 473-2.avif
+
+## 475 · 미디 운하에 정박한 수상가옥 (프랑스)
+
+Peter Haas · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Houseboat_Canal_du_Midi_Poilhes-DSC_0082.jpg)
+
+Houseboat Canal du Midi Poilhes-DSC 0082.jpg  
+474-0.avif · 474-1.avif · 474-2.avif
+
+## 476 · 스톡홀름의 쇄빙선 상트 에리크 (스웨덴)
+
+Julian Herzog · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:SS_Sankt_Erik_icebreaker_museum_ship_Stockholm_2016_02.jpg)
+
+SS Sankt Erik icebreaker museum ship Stockholm 2016 02.jpg  
+475-0.avif · 475-1.avif · 475-2.avif
+
+## 477 · 바탈라섬의 수상 비행기 (몰디브)
+
+Gzzz · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Floatplane_at_Bathala_%28Maldives%29.jpg)
+
+Floatplane at Bathala (Maldives).jpg  
+476-0.avif · 476-1.avif · 476-2.avif
+
+## 478 · 파둠의 굴착기 (인도)
+
+Timothy A. Gonsalves · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:JCB_215LC_Padum_Zanskar_Jun24_A7CR_01095.jpg)
+
+JCB 215LC Padum Zanskar Jun24 A7CR 01095.jpg  
+477-0.avif · 477-1.avif · 477-2.avif
+
+## 479 · 브루클린 마린파크의 낡은 승합차 (미국)
+
+Rhododendrites · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Abandoned_van_in_Marine_Park_%2891076p%292.jpg)
+
+Abandoned van in Marine Park (91076p)2.jpg  
+478-0.avif · 478-1.avif · 478-2.avif
+
+## 480 · 글렌피넌 고가교 위 증기 열차 (영국)
+
+Eric Kilby · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Glenfinnan_Viaduct_-_Jacobite_Express.jpg)
+
+Glenfinnan Viaduct - Jacobite Express.jpg  
+479-0.avif · 479-1.avif · 479-2.avif
+
+## 481 · 프레더릭 공항의 포드 트라이모터 조종석 (미국)
+
+Acroterion · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:NC8407_Ford_4-AT_Tri-Motor_MD1.jpg)
+
+NC8407 Ford 4-AT Tri-Motor MD1.jpg  
+480-0.avif · 480-1.avif · 480-2.avif
+
+## 482 · 워싱턴산 등산 열차 (미국)
+
+King of Hearts · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Mount_Washington_Cog_Railway_October_2021_024.jpg)
+
+Mount Washington Cog Railway October 2021 024.jpg  
+481-0.avif · 481-1.avif · 481-2.avif
+
+## 483 · 코파크의 좌초된 배 (영국)
+
+Eric Kilby from Somerville, MA, USA · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Corpach_Shipwreck_%2855081398648%29.jpg)
+
+Corpach Shipwreck (55081398648).jpg  
+482-0.avif · 482-1.avif · 482-2.avif
+
+## 484 · 빈니차역의 디젤 기관차 (우크라이나)
+
+George Chernilevsky · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Diesel_locomotive_ChME3-5947_in_Vinnitsa_railway_station%2C_Ukraine%2C_2012.jpg)
+
+Diesel locomotive ChME3-5947 in Vinnitsa railway station, Ukraine, 2012.jpg  
+483-0.avif · 483-1.avif · 483-2.avif
+
+## 485 · 시칠리아 만자파네 박물관의 마차 (이탈리아)
+
+Berthold Werner · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Grotta_Mangiapane_Museum_Sicilian_Cart_BW_2025-04-30_14-49-18.jpg)
+
+Grotta Mangiapane Museum Sicilian Cart BW 2025-04-30 14-49-18.jpg  
+484-0.avif · 484-1.avif · 484-2.avif
+
+## 486 · 세트항의 세븐 시스 보이저호 (프랑스)
+
+Christian Ferrer · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Seven_Seas_Voyager_%28ship%2C_2003%29%2C_S%C3%A8te_01.jpg)
+
+Seven Seas Voyager (ship, 2003), Sète 01.jpg  
+485-0.avif · 485-1.avif · 485-2.avif
+
+## 487 · 크론시타트 조선소의 겨울 풍경 (러시아)
+
+Nikolai Bulykin · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%BE%D0%BD%D1%88%D1%82%D0%B0%D0%B4%D1%82%2C_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%BE%D0%BA_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9_%282%29.jpg)
+
+Кронштадт, Алексеевский док сверху зимой (2).jpg  
+486-0.avif · 486-1.avif · 486-2.avif
+
+## 488 · 방비엥 논길의 나무 그네 (라오스)
+
+Basile Morin · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Wooden_bench_swing_and_wicker_hammocks_on_a_bamboo_footbridge_in_paddy_fields_a_sunny_day_during_the_monsoon%2C_Vang_Vieng%2C_Laos.jpg)
+
+Wooden bench swing and wicker hammocks on a bamboo footbridge in paddy fields a sunny day during the monsoon, Vang Vieng, Laos.jpg  
+487-0.avif · 487-1.avif · 487-2.avif
+
+## 489 · 베를린 알렉산더 광장의 세계시계 (독일)
+
+Diego Delso, [delso.photo](https://delso.photo/), License CC BY-SA · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Reloj_Mundial%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_46-48_HDR.jpg)
+
+Reloj Mundial, Berlín, Alemania, 2016-04-22, DD 46-48 HDR.jpg  
+488-0.avif · 488-1.avif · 488-2.avif
+
+## 490 · 나폴리 카포디몬테 미술관의 샹들리에 (이탈리아)
+
+Livioandronico2013 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Chandelier_of_the_nineteenth_century_in_the_Museo_di_Capodimonte_%28Napoli%29.jpg)
+
+Chandelier of the nineteenth century in the Museo di Capodimonte (Napoli).jpg  
+489-0.avif · 489-1.avif · 489-2.avif
+
+## 491 · 아그파 옵티마 필름 카메라 (촬영지 미확인)
+
+Photo by CEphoto, Uwe Aranas · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Agfa-Optima-1A-01.jpg)
+
+Agfa-Optima-1A-01.jpg  
+490-0.avif · 490-1.avif · 490-2.avif
+
+## 492 · 오토매틱 손목시계 뒷면 (촬영지 미확인)
+
+Petar Milošević · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Self-winding_wristwatch_%28transparent_backside%29.jpg)
+
+Self-winding wristwatch (transparent backside).jpg  
+491-0.avif · 491-1.avif · 491-2.avif
+
+## 493 · 툰토르프에서 수확한 빌베리 (스웨덴)
+
+W.carter · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Fresh_bilberries_picked_in_Tuntorp_4.jpg)
+
+Fresh bilberries picked in Tuntorp 4.jpg  
+492-0.avif · 492-1.avif · 492-2.avif
+
+## 494 · 닭고기와 채소를 곁들인 쌀요리 (촬영지 미확인)
+
+Petar Milošević · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Parboiled_rice_with_chicken%2C_peppers%2C_cucurbita%2C_peas_and_tomato.jpg)
+
+Parboiled rice with chicken, peppers, cucurbita, peas and tomato.jpg  
+493-0.avif · 493-1.avif · 493-2.avif
+
+## 495 · 켈렌 예배당의 타일 장식 (룩셈부르크)
+
+Cayambe · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Kehlen_chapelle_rue_d_Olm_int_01.jpg)
+
+Kehlen chapelle rue d Olm int 01.jpg  
+494-0.avif · 494-1.avif · 494-2.avif
+
+## 496 · 테네리페섬의 카나리아대극 (스페인)
+
+Cayambe · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Euphorbia_canariensis_Tenerife_2012.jpg)
+
+Euphorbia canariensis Tenerife 2012.jpg  
+495-0.avif · 495-1.avif · 495-2.avif
+
+## 497 · 빈니차에서 채집한 버섯 바구니 (우크라이나)
+
+George Chernilevsky · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Edible_mushrooms_in_baskets_2022_G1.jpg)
+
+Edible mushrooms in baskets 2022 G1.jpg  
+496-0.avif · 496-1.avif · 496-2.avif
+
+## 498 · 샤르트르 대성당의 천문시계 (프랑스)
+
+Selbymay · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Chartres_-_Horloge_astro_03.jpg)
+
+Chartres - Horloge astro 03.jpg  
+497-0.avif · 497-1.avif · 497-2.avif
+
+## 499 · 카메라 렌즈와 접사 튜브 (촬영지 미확인)
+
+Carlos Valenzuela Montuy · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:Photographic_lenses_and_tubes_2025.jpg)
+
+Photographic lenses and tubes 2025.jpg  
+498-0.avif · 498-1.avif · 498-2.avif
+
+## 500 · 포인트레이스 등대의 프레넬 렌즈 (미국)
+
+© Frank Schulenburg · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [위키미디어 공용 원본](https://commons.wikimedia.org/wiki/File:First_order_Fresnel_lens_at_Point_Reyes_lighthouse.jpg)
+
+First order Fresnel lens at Point Reyes lighthouse.jpg  
+499-0.avif · 499-1.avif · 499-2.avif
+
